@@ -12,7 +12,7 @@ MSFE @ UIUC · Commodity futures & options
 | Commodity Derivatives Research Platform | ~24.7M Chinese option-day records with IV & Greeks, Databento CME pipeline, China vs. CME spreads | [Live demo](https://fasresearch-demo.pages.dev) |
 | GAN-SDF on China A-Shares | GAN-based stochastic discount factor on 1,100+ A-shares · 2.31 out-of-sample Sharpe (2023–2025 backtest) | [Repo](https://github.com/winztonfas/GAN-Method_application_in_ChinaA-Share_market) |
 | AI Trading RSI Framework | 3-layer bounded recursive self-improvement reference architecture & risk audit | [Repo](https://github.com/winztonfas/ai-trading-rsi-framework) |
-| FIN 556 Group 4 Portal | Interactive CME futures price-discovery & liquidity research portal | [Repo](https://github.com/winztonfas/fin556-group4) |
+| FIN 556 Group 4 Portal | Interactive CME futures price-discovery & liquidity research portal | [Repo](https://github.com/uiuc-fin556-algo-market-micro-fall-2026/group_04) |
 | Lithium Carbonate Futures Alpha | Alpha research on lithium carbonate futures | [Repo](https://github.com/winztonfas/AlphaResearch_LC_Futures) |
 | US Commodities & Chinese Sectors | Predictive information in US commodity futures for Chinese sector returns | [Repo](https://github.com/winztonfas/uiuc_commodity_research) |
 | CityU-Tracker | Anonymous graduate admissions tracker for CityU Macau students | [Repo](https://github.com/winztonfas/CityU-Tracker) |
