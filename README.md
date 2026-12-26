@@ -16,3 +16,18 @@ MSFE @ UIUC · Commodity futures & options
 | Lithium Carbonate Futures Alpha | Alpha research on lithium carbonate futures | [Repo](https://github.com/winztonfas/AlphaResearch_LC_Futures) |
 | US Commodities & Chinese Sectors | Predictive information in US commodity futures for Chinese sector returns | [Repo](https://github.com/winztonfas/uiuc_commodity_research) |
 | CityU-Tracker | Anonymous graduate admissions tracker for CityU Macau students | [Repo](https://github.com/winztonfas/CityU-Tracker) |
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/winztonfas/winztonfas/main/assets/commit-index-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/winztonfas/winztonfas/main/assets/commit-index-light.svg"
+  />
+  <img
+    alt="$WINZ Commit Index — 52W GitHub contribution candlestick chart"
+    src="https://raw.githubusercontent.com/winztonfas/winztonfas/main/assets/commit-index-light.svg"
+  />
+</picture>
